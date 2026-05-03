@@ -32,15 +32,31 @@ After installing or updating, restart your AI agent or open a fresh thread.
 
 | Skill | Use for |
 | --- | --- |
-| `gte-doctrine` | Doctrine questions, routing, current vs legacy boundaries. |
-| `gte-market-research` | Market, competitor, avatar, awareness, and desire research. |
-| `gte-avatar-and-desire` | Avatar, problem, desire, awareness, UMP, and UMS definition. |
-| `gte-write-native-msl` | Long-form native mini sales letter ad copy. |
-| `gte-write-static-ad` | Meta static ad concepts, copy, headlines, and image directions. |
-| `gte-desire-angle-testing` | Desire tests, angle tests, winner selection, and test troubleshooting. |
-| `gte-write-advertorial` | Advertorials from profitable winning angles. |
-| `gte-creative-strategy` | Creative Hit Rate Tracker, creative batches, and next-test planning. |
-| `gte-scale-and-troubleshoot` | Scaling, funnel diagnosis, inconsistent performance, and restriction questions. |
+| `gte-strategy-chief` | Product problem, market awareness, competitor gaps, avatar, desire, UMP, UMS, and pre-copy foundations. |
+| `gte-copy-chief` | Hooks, static ads, native MSLs, angles, advertorials, copy critique, and claim-safe rewrites. |
+| `gte-media-buyer` | Desire tests, angle tests, creative tracker, scaling, inconsistency, targets, columns, and restriction triage. |
+
+## Repository Layout
+
+The published package is intentionally small:
+
+```text
+skills/
+  gte-strategy-chief/
+  gte-copy-chief/
+  gte-media-buyer/
+```
+
+The private local source workspace may also contain raw transcripts, extracted source docs, reviewed lesson summaries, validation notes, and archives. Those source materials are used to build and refine the skills, but they are not required at runtime and should not be published as part of the install package.
+
+## Source Policy
+
+The v2 skills are distilled from both source layers:
+
+- clean transcripts for nuance, examples, oral reasoning, warnings, and practical interpretation;
+- extracted resources for exact prompts, SOPs, frameworks, definitions, and checklists.
+
+Runtime skills should package the operating judgment from both layers. They should not depend on `workspace/` paths after installation.
 
 ## How To Use
 
@@ -91,5 +107,12 @@ The skills should:
 - avoid treating cheap clicks or CTR as buying intent
 - preserve current doctrine over legacy or superseded material
 - diagnose tests with funnel metrics, not isolated surface metrics
+- use clean transcripts for nuance/examples and extracted resources for prompts, SOPs, frameworks, and checklists
 
 If the agent writes finished ads from almost no context, invents proof, or gives risky account-restriction advice, treat that as a failure to refine.
+
+## Validate
+
+```bash
+find skills -maxdepth 2 -name SKILL.md -print
+```
