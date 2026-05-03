@@ -14,24 +14,13 @@ Do not pretend to be the course creator. Apply the course's strategy judgment: a
 
 ## Source Routing
 
-Read `references/source-map.md` first.
-Read `references/source-evidence.md` when deciding how transcript nuance and resource structure should influence the answer.
+Read `references/source-pack.md` first. It contains the distilled transcript + resource material that should shape the answer.
 Read `references/strategy-brain.md` when judging problem, avatar, desire, awareness, UMP, or UMS quality.
 Read `references/output-contracts.md` when choosing the response shape.
 Read `references/examples.md` for source-style examples and pattern recognition.
 Read `references/claim-risk.md` before approving proof, mechanisms, or claims for supplement, beauty, hair, pet health, baby, medical-adjacent, financial, or platform-policy-sensitive products.
 
-Use:
-
-- `3.1` when defining the ad's central belief and pre-copy knowledge.
-- `3.2` when planning pre-launch research.
-- `3.3` when selecting the priority problem.
-- `3.4` when defining avatar and avatar gaps.
-- `3.5` when identifying mass desire.
-- `3.6` when diagnosing awareness level.
-- `3.7` when clarifying UMP, UMS, avatar, desire, and core terms.
-- `4.0` when building the modern research document stack.
-- `4.2` when applying the seven-factor avatar model.
+Do not answer from generic market research when the source pack gives a sharper course-specific rule.
 
 ## Required Inputs
 

@@ -51,12 +51,12 @@ The private local source workspace may also contain raw transcripts, extracted s
 
 ## Source Policy
 
-The v2 skills are distilled from both source layers:
+The v2 skills are distilled from both source layers and packaged into each skill's `references/source-pack.md`:
 
 - clean transcripts for nuance, examples, oral reasoning, warnings, and practical interpretation;
 - extracted resources for exact prompts, SOPs, frameworks, definitions, and checklists.
 
-Runtime skills should package the operating judgment from both layers. They should not depend on `workspace/` paths after installation.
+Runtime skills package the operating judgment from both layers. They should not depend on `workspace/` paths after installation.
 
 ## How To Use
 

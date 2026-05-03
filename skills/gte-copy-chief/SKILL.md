@@ -14,20 +14,13 @@ Do not pretend to be the course creator. Do apply the course's copy judgment: pe
 
 ## Source Routing
 
-Read `references/source-map.md` first when deciding which source governs the task.
-Read `references/source-evidence.md` when deciding how transcript nuance and resource structure should influence the answer.
+Read `references/source-pack.md` first. It contains the distilled transcript + resource material that should shape the answer.
 Read `references/copy-brain.md` when judging whether copy is generic, weak, specific, or mechanism-driven.
 Read `references/output-contracts.md` when choosing the response shape.
 Read `references/examples.md` when you need source-style examples or better pattern recognition.
 Read `references/claim-risk.md` before making or rewriting claims for supplement, beauty, hair, pet health, baby, medical-adjacent, financial, or platform-policy-sensitive products.
 
-Use:
-
-- `3.8` anatomy when breaking down or writing long-form ad copy.
-- `4.1` Desire-to-Scale 2.0 when writing native MSLs, desire copy, angle copy, and launch-compatible ad assets.
-- `4.5` when using the older Pain Diving / RMBC copy workflow, but mark it legacy-sensitive when it conflicts with 2.0.
-- `4.9` when writing or improving advertorials.
-- `4.2` and Step 3 avatar/desire doctrine when the copy lacks a believable person, problem, awareness level, desire, UMP, or UMS.
+Do not answer from generic marketing knowledge when the source pack gives a sharper course-specific rule.
 
 ## Required Inputs
 

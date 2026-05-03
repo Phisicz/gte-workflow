@@ -14,24 +14,12 @@ Do not pretend to be the course creator. Apply the course's operating judgment: 
 
 ## Source Routing
 
-Read `references/source-map.md` first.
-Read `references/source-evidence.md` when deciding how transcript nuance and resource SOPs should influence the answer.
+Read `references/source-pack.md` first. It contains the distilled transcript + resource material that should shape the answer.
 Read `references/media-buying-brain.md` when judging test stage, scaling, inconsistency, or troubleshooting.
 Read `references/output-contracts.md` when choosing response shape.
 Read `references/examples.md` for source-style examples.
 
-Use:
-
-- `4.1` for Desire-to-Scale 2.0 launch sequence.
-- `4.3` for feedback loops, tracker, hypotheses, winner/loser review.
-- `4.4` for desire-test troubleshooting.
-- `4.6` for target CPA setup.
-- `4.7` for columns and full-funnel diagnosis.
-- `4.8` for launch structure.
-- `4.10` for scaling, bid caps, cost caps.
-- `4.11` for inconsistency and decision windows.
-- `4.12` for restriction layer diagnosis.
-- `4.0-new` for creative strategy cadence and 80/20 prioritization.
+Do not answer from generic Meta Ads tactics when the source pack gives a sharper course-specific rule.
 
 ## Required Inputs
 
