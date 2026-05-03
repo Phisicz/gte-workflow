@@ -1,6 +1,6 @@
 # gte-workflow
 
-Private Codex skill set for applying the GTE ecommerce advertising workflow.
+Private skill set for applying the GTE ecommerce advertising workflow with AI coding agents.
 
 This package helps an operator use the GTE doctrine for ecommerce research, avatar and desire work, ad copy, static ads, advertorials, creative testing, scaling, and troubleshooting.
 
@@ -8,7 +8,7 @@ The skills are intentionally conservative: they should not jump straight to laun
 
 ## Quick Start
 
-After installing the skills, restart Codex or open a fresh Codex thread so the new skills are discovered.
+After installing the skills, restart your AI agent or open a fresh thread so the new skills are discovered.
 
 Then ask normal ecommerce questions. You do not need to mention GTE terms.
 
@@ -28,28 +28,45 @@ The expected behavior is not always immediate output. If key inputs are missing,
 
 ## Installation
 
-Install all GTE skills globally for Codex:
+Install the package:
 
 ```bash
-npx skills add https://github.com/Phisicz/gte-workflow.git -g --agent codex --skill '*' --copy -y
+npx skills add https://github.com/Phisicz/gte-workflow.git
 ```
 
-Verify the install:
+The installer will ask which scope, agent, and skills you want to install. For most users, choose your AI agent and install all `gte-*` skills.
+
+List the available skills without installing:
 
 ```bash
-find ~/.agents/skills -mindepth 1 -maxdepth 1 -type d -name 'gte-*' | wc -l
-find ~/.agents/skills/gte-* -maxdepth 1 -name 'SKILL.md' -type f | wc -l
+npx skills add https://github.com/Phisicz/gte-workflow.git --list
 ```
 
-Both commands should return `9`.
+Verify installed skills:
+
+```bash
+npx skills list
+```
+
+If you installed globally:
+
+```bash
+npx skills list -g
+```
 
 Update later:
+
+```bash
+npx skills update
+```
+
+The update command will ask what to update when needed. If you installed globally and want a non-interactive update:
 
 ```bash
 npx skills update -g -y
 ```
 
-After any install or update, restart Codex or open a fresh thread.
+After any install or update, restart your AI agent or open a fresh thread.
 
 ## Installed Skills
 
@@ -327,15 +344,29 @@ The installed skill checker validates that:
 - references are copied files, not symlinks
 - installed skills do not depend on source workspace doctrine paths at runtime
 
-## Updating A Skill
+## Updating Installed Skills
 
-Use this flow for clean updates:
+For users, update through the skills CLI:
 
-1. Edit the source candidate in `workspace/08_skill_candidates/<skill>/`.
-2. Run `python3 scripts/check_skill_candidates.py`.
-3. Copy the updated candidate into `skills/<skill>/`.
-4. Copy the updated installed skill into `~/.agents/skills/<skill>/`.
-5. Run `python3 scripts/check_installed_skills.py`.
-6. Restart Codex or open a fresh thread.
+```bash
+npx skills update
+```
 
-Do not edit only the installed copy. The candidate is the source of truth.
+If the skills were installed globally and you want to skip prompts:
+
+```bash
+npx skills update -g -y
+```
+
+Do not edit installed skill folders directly. Local edits can be overwritten by the next update.
+
+## Maintainer Release Flow
+
+Use this flow when publishing a new version of the package:
+
+1. Update the source skill candidates in the private build workspace.
+2. Rebuild the distributable `skills/gte-*` folders.
+3. Run the candidate and installed-skill validators in the build workspace.
+4. Copy the updated `README.md` and `skills/` folders into the package repo.
+5. Commit and push the package repo.
+6. Users can then run `npx skills update`.
